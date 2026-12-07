@@ -13,6 +13,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+PRODUCT_PACKAGE_OVERLAYS += device/generic/car/emulator/product_overlay
+
 $(call inherit-product, packages/services/Car/car_product/build/car_product.mk)
 
 # Install automotive specific battery health HAL
